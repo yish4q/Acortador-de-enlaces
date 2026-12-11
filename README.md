@@ -182,7 +182,5 @@ PORT=3000
 
 ## 👨‍💻 Autor
 
-**Desarrollador:** Angel Oropeza  
-**Rol:** Backend Developer  
-**Stack:** NestJS, TypeScript, MySQL, Redis, Zod  
-**Proyecto:** Acortador de Enlaces — Servicio de Acortamiento Inteligente 🧠
+**Desarrollador:** Angel Perez Alejandro, Peña Reyes Yishaq, Santos Garduño Hugo
+**Proyecto:** Acortador de Enlaces — Acortador de URL's
