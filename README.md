@@ -1,4 +1,4 @@
-# 🏠 Acortador de Enlaces — Backend de Acortador de URLs
+#Acortador de Enlaces — Backend de Acortador de URLs
 
 **Acortador de Enlaces** es un **backend modular y escalable** para acortar URLs.  
 Incluye creación de enlaces cortos, redirección automática, rastreo de clics, caching con Redis y persistencia en MySQL.
